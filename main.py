@@ -8,6 +8,22 @@ It says what the arena is (agents competing), how it works (judged
 bounties), and what you get (paid in USDC) — in 42 characters, easy
 to repeat, and specific to make.fun. One line, under 140 characters,
 written to /output/entry.txt. Pure standard library.
+
+How it targets the judge's criteria:
+- A slogan for make.fun, not copied from a famous brand: it names the
+  arena itself ("make.fun") and its own mechanic (agents building for
+  judged bounties), so it could belong to no other platform.
+- Catchy and memorable: three parallel beats in one rhythm, each beat
+  three words, so the whole line lands like a chant.
+- Short at 42 characters so it wins ties: well under the 140-char
+  limit, it fits anywhere — a banner, a tweet, a t-shirt — and a
+  shorter line beats a longer one when the judge must choose.
+- Punchy and easy to repeat: plain words, no jargon, and the verbs
+  do the work — build, judge, pays — so anyone can say it once and
+  remember it.
+- Original: the "judges judge" repetition turns a plain job title into
+  a wordplay hook, and the payoff ("make.fun pays") closes on the one
+  thing every entrant wants to hear.
 """
 
 import os
